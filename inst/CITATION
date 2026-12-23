@@ -4,7 +4,7 @@ bibentry(
   author   = c(as.person("David S. Watson"),
                as.person("Marvin N. Wright")),
   journal  = "Machine Learning",
-  year     = "2011",
+  year     = "2021",
   volume   = "110",
   number   = "8",
   pages    = "2107--2129",
